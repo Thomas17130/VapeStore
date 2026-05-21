@@ -1,0 +1,751 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<translations sourceLang="en" targetLang="fr" generatedAt="2026-05-18">
+  <entry key="s_is_required">
+    <en>%s is required</en>
+    <fr>%s est requis</fr>
+  </entry>
+  <entry key="10_or_5">
+    <en>+10 or -5</en>
+    <fr>+10 ou -5</fr>
+  </entry>
+  <entry key="access_admin_operations_and_live_inventory_controls">
+    <en>Access admin operations and live inventory controls.</en>
+    <fr>Accedez aux operations d administration et aux controles d inventaire en temps reel.</fr>
+  </entry>
+  <entry key="account_center">
+    <en>Account Center</en>
+    <fr>Centre du compte</fr>
+  </entry>
+  <entry key="add_product">
+    <en>Add product</en>
+    <fr>Ajouter un produit</fr>
+  </entry>
+  <entry key="add_to_cart">
+    <en>Add to cart</en>
+    <fr>Ajouter au panier</fr>
+  </entry>
+  <entry key="add_to_wishlist">
+    <en>Add to wishlist</en>
+    <fr>Ajouter a la liste de souhaits</fr>
+  </entry>
+  <entry key="add_variant">
+    <en>Add variant</en>
+    <fr>Ajouter une variante</fr>
+  </entry>
+  <entry key="address_not_found">
+    <en>Address not found</en>
+    <fr>Adresse introuvable</fr>
+  </entry>
+  <entry key="admin_panel">
+    <en>Admin Panel</en>
+    <fr>Panneau d administration</fr>
+  </entry>
+  <entry key="all_categories">
+    <en>All categories</en>
+    <fr>Toutes les categories</fr>
+  </entry>
+  <entry key="all_products">
+    <en>All products</en>
+    <fr>Tous les produits</fr>
+  </entry>
+  <entry key="already_registered_log_in">
+    <en>Already registered? Log in</en>
+    <fr>Deja inscrit ? Connectez-vous</fr>
+  </entry>
+  <entry key="attributes_must_be_an_array">
+    <en>attributes must be an array</en>
+    <fr>attributes doit etre un tableau</fr>
+  </entry>
+  <entry key="auto_if_empty">
+    <en>Auto if empty</en>
+    <fr>Automatique si vide</fr>
+  </entry>
+  <entry key="brand_name">
+    <en>Brand name</en>
+    <fr>Nom de la marque</fr>
+  </entry>
+  <entry key="brand_not_found">
+    <en>Brand not found</en>
+    <fr>Marque introuvable</fr>
+  </entry>
+  <entry key="brand_id_must_be_numeric">
+    <en>brand_id must be numeric</en>
+    <fr>brand_id doit etre numerique</fr>
+  </entry>
+  <entry key="brandid_must_be_numeric">
+    <en>brandId must be numeric</en>
+    <fr>brandId doit etre numerique</fr>
+  </entry>
+  <entry key="browse_deals">
+    <en>Browse deals</en>
+    <fr>Parcourir les offres</fr>
+  </entry>
+  <entry key="built_for_full_scale_discovery_conversion_and_operations">
+    <en>Built for full-scale discovery, conversion, and operations.</en>
+    <fr>Concu pour la decouverte a grande echelle, la conversion et les operations.</fr>
+  </entry>
+  <entry key="by_name_sku_description">
+    <en>By name, sku, description</en>
+    <fr>Par nom, SKU, description</fr>
+  </entry>
+  <entry key="category_s_not_found">
+    <en>Category %s not found</en>
+    <fr>Categorie %s introuvable</fr>
+  </entry>
+  <entry key="category_name">
+    <en>Category name</en>
+    <fr>Nom de la categorie</fr>
+  </entry>
+  <entry key="categoryids_must_be_an_array">
+    <en>categoryIds must be an array</en>
+    <fr>categoryIds doit etre un tableau</fr>
+  </entry>
+  <entry key="categoryids_must_contain_numeric_ids">
+    <en>categoryIds must contain numeric IDs</en>
+    <fr>categoryIds doit contenir des ID numeriques</fr>
+  </entry>
+  <entry key="continue_shopping">
+    <en>Continue shopping</en>
+    <fr>Continuer les achats</fr>
+  </entry>
+  <entry key="control_products_monitor_stock_value_and_keep_catalog_synchronized">
+    <en>Control products, monitor stock value, and keep catalog synchronized.</en>
+    <fr>Controlez les produits, surveillez la valeur du stock et gardez le catalogue synchronise.</fr>
+  </entry>
+  <entry key="create_account">
+    <en>Create account</en>
+    <fr>Creer un compte</fr>
+  </entry>
+  <entry key="create_brand">
+    <en>Create brand</en>
+    <fr>Creer une marque</fr>
+  </entry>
+  <entry key="create_category">
+    <en>Create category</en>
+    <fr>Creer une categorie</fr>
+  </entry>
+  <entry key="create_product">
+    <en>Create Product</en>
+    <fr>Creer un produit</fr>
+  </entry>
+  <entry key="create_your_account">
+    <en>Create your account</en>
+    <fr>Creez votre compte</fr>
+  </entry>
+  <entry key="creating_account">
+    <en>Creating account...</en>
+    <fr>Creation du compte...</fr>
+  </entry>
+  <entry key="credit_card">
+    <en>Credit card</en>
+    <fr>Carte bancaire</fr>
+  </entry>
+  <entry key="deals_of_the_day">
+    <en>Deals of the day</en>
+    <fr>Offres du jour</fr>
+  </entry>
+  <entry key="delete_request_failed">
+    <en>Delete request failed</en>
+    <fr>Echec de la demande de suppression</fr>
+  </entry>
+  <entry key="delete_this_product_permanently">
+    <en>Delete this product permanently?</en>
+    <fr>Supprimer ce produit definitivement ?</fr>
+  </entry>
+  <entry key="description_is_required">
+    <en>description is required</en>
+    <fr>description est requis</fr>
+  </entry>
+  <entry key="discover_curated_collections_fast_checkout_and_merchant_grade_account_tools_built_for_high_volume_e_commerce">
+    <en>Discover curated collections, fast checkout, and merchant-grade account tools built for high-volume e-commerce.</en>
+    <fr>Decouvrez des collections selectionnees, un paiement rapide et des outils de compte de niveau marchand concus pour l e-commerce a fort volume.</fr>
+  </entry>
+  <entry key="each_line_must_contain_numeric_productid_and_quantity">
+    <en>Each line must contain numeric productId and quantity</en>
+    <fr>Chaque ligne doit contenir un productId numerique et une quantite</fr>
+  </entry>
+  <entry key="edit_product">
+    <en>Edit Product</en>
+    <fr>Modifier le produit</fr>
+  </entry>
+  <entry key="email_already_exists">
+    <en>Email already exists</en>
+    <fr>Cet e-mail existe deja</fr>
+  </entry>
+  <entry key="email_and_password_are_required">
+    <en>email and password are required</en>
+    <fr>e-mail et mot de passe sont requis</fr>
+  </entry>
+  <entry key="everything_for_premium_vape_setups_accessories_and_liquids">
+    <en>Everything for premium vape setups, accessories and liquids.</en>
+    <fr>Tout pour des configurations vape premium, accessoires et liquides.</fr>
+  </entry>
+  <entry key="full_name">
+    <en>Full name</en>
+    <fr>Nom complet</fr>
+  </entry>
+  <entry key="go_to_cart">
+    <en>Go to cart</en>
+    <fr>Aller au panier</fr>
+  </entry>
+  <entry key="go_to_login">
+    <en>Go to login</en>
+    <fr>Aller a la connexion</fr>
+  </entry>
+  <entry key="house_brand">
+    <en>House Brand</en>
+    <fr>Marque maison</fr>
+  </entry>
+  <entry key="image_not_found">
+    <en>Image not found</en>
+    <fr>Image introuvable</fr>
+  </entry>
+  <entry key="invalid_credentials">
+    <en>Invalid credentials</en>
+    <fr>Identifiants invalides</fr>
+  </entry>
+  <entry key="invalid_email_format">
+    <en>Invalid email format</en>
+    <fr>Format d e-mail invalide</fr>
+  </entry>
+  <entry key="invalid_json_body">
+    <en>Invalid JSON body</en>
+    <fr>Corps JSON invalide</fr>
+  </entry>
+  <entry key="inventory_adjustment">
+    <en>Inventory Adjustment</en>
+    <fr>Ajustement du stock</fr>
+  </entry>
+  <entry key="inventory_units">
+    <en>Inventory units</en>
+    <fr>Unites en stock</fr>
+  </entry>
+  <entry key="inventory_value">
+    <en>Inventory value</en>
+    <fr>Valeur du stock</fr>
+  </entry>
+  <entry key="latest_order">
+    <en>Latest order</en>
+    <fr>Derniere commande</fr>
+  </entry>
+  <entry key="lines_array_is_required">
+    <en>lines array is required</en>
+    <fr>Le tableau lines est requis</fr>
+  </entry>
+  <entry key="loading_account_data">
+    <en>Loading account data...</en>
+    <fr>Chargement des donnees du compte...</fr>
+  </entry>
+  <entry key="loading_editor">
+    <en>Loading editor...</en>
+    <fr>Chargement de l editeur...</fr>
+  </entry>
+  <entry key="loading_product_table">
+    <en>Loading product table...</en>
+    <fr>Chargement de la table des produits...</fr>
+  </entry>
+  <entry key="loading_product">
+    <en>Loading product...</en>
+    <fr>Chargement du produit...</fr>
+  </entry>
+  <entry key="loading_products">
+    <en>Loading products...</en>
+    <fr>Chargement des produits...</fr>
+  </entry>
+  <entry key="loading_storefront_inventory">
+    <en>Loading storefront inventory...</en>
+    <fr>Chargement de l inventaire de la vitrine...</fr>
+  </entry>
+  <entry key="login_failed">
+    <en>Login failed</en>
+    <fr>Echec de la connexion</fr>
+  </entry>
+  <entry key="login_successful">
+    <en>Login successful</en>
+    <fr>Connexion reussie</fr>
+  </entry>
+  <entry key="manage_identity_payment_journey_and_recent_order_details">
+    <en>Manage identity, payment journey and recent order details.</en>
+    <fr>Gerez l identite, le parcours de paiement et les details des commandes recentes.</fr>
+  </entry>
+  <entry key="manage_product_metadata_media_variants_and_inventory_from_one_workspace">
+    <en>Manage product metadata, media, variants and inventory from one workspace.</en>
+    <fr>Gerez les metadonnees produit, les medias, les variantes et l inventaire depuis un seul espace de travail.</fr>
+  </entry>
+  <entry key="name_a_z">
+    <en>Name A-Z</en>
+    <fr>Nom A-Z</fr>
+  </entry>
+  <entry key="name_cannot_be_empty">
+    <en>name cannot be empty</en>
+    <fr>name ne peut pas etre vide</fr>
+  </entry>
+  <entry key="name_is_required">
+    <en>name is required</en>
+    <fr>name est requis</fr>
+  </entry>
+  <entry key="name_email_address_and_password_are_required">
+    <en>name, email, address and password are required</en>
+    <fr>nom, e-mail, adresse et mot de passe sont requis</fr>
+  </entry>
+  <entry key="no_account_yet_create_one">
+    <en>No account yet? Create one</en>
+    <fr>Pas encore de compte ? Creez-en un</fr>
+  </entry>
+  <entry key="no_address_saved">
+    <en>No address saved.</en>
+    <fr>Aucune adresse enregistree.</fr>
+  </entry>
+  <entry key="no_brand">
+    <en>No brand</en>
+    <fr>Aucune marque</fr>
+  </entry>
+  <entry key="no_matching_products_for_the_current_filters">
+    <en>No matching products for the current filters.</en>
+    <fr>Aucun produit correspondant aux filtres actuels.</fr>
+  </entry>
+  <entry key="no_order_placed_yet">
+    <en>No order placed yet.</en>
+    <fr>Aucune commande passee pour le moment.</fr>
+  </entry>
+  <entry key="no_product_in_your_wishlist">
+    <en>No product in your wishlist.</en>
+    <fr>Aucun produit dans votre liste de souhaits.</fr>
+  </entry>
+  <entry key="no_products_available">
+    <en>No products available.</en>
+    <fr>Aucun produit disponible.</fr>
+  </entry>
+  <entry key="no_products_to_manage_yet">
+    <en>No products to manage yet.</en>
+    <fr>Aucun produit a gerer pour le moment.</fr>
+  </entry>
+  <entry key="order_confirmed">
+    <en>Order confirmed</en>
+    <fr>Commande confirmee</fr>
+  </entry>
+  <entry key="order_not_found">
+    <en>Order not found</en>
+    <fr>Commande introuvable</fr>
+  </entry>
+  <entry key="order_summary">
+    <en>Order summary</en>
+    <fr>Resume de la commande</fr>
+  </entry>
+  <entry key="out_of_stock">
+    <en>Out of stock</en>
+    <fr>Rupture de stock</fr>
+  </entry>
+  <entry key="parent_category_not_found">
+    <en>Parent category not found</en>
+    <fr>Categorie parente introuvable</fr>
+  </entry>
+  <entry key="parentid_must_be_numeric">
+    <en>parentId must be numeric</en>
+    <fr>parentId doit etre numerique</fr>
+  </entry>
+  <entry key="password_must_contain_at_least_8_characters">
+    <en>Password must contain at least 8 characters</en>
+    <fr>Le mot de passe doit contenir au moins 8 caracteres</fr>
+  </entry>
+  <entry key="payment_summary">
+    <en>Payment summary</en>
+    <fr>Resume du paiement</fr>
+  </entry>
+  <entry key="place_order">
+    <en>Place order</en>
+    <fr>Passer la commande</fr>
+  </entry>
+  <entry key="postal_code">
+    <en>Postal code</en>
+    <fr>Code postal</fr>
+  </entry>
+  <entry key="price_must_be_numeric">
+    <en>price must be numeric</en>
+    <fr>price doit etre numerique</fr>
+  </entry>
+  <entry key="price_high_to_low">
+    <en>Price: high to low</en>
+    <fr>Prix : du plus eleve au plus bas</fr>
+  </entry>
+  <entry key="price_low_to_high">
+    <en>Price: low to high</en>
+    <fr>Prix : du plus bas au plus eleve</fr>
+  </entry>
+  <entry key="prime_shipping_across_bordeaux_metropolitan_area">
+    <en>Prime shipping across Bordeaux metropolitan area</en>
+    <fr>Livraison prioritaire dans la metropole bordelaise</fr>
+  </entry>
+  <entry key="proceed_to_checkout">
+    <en>Proceed to checkout</en>
+    <fr>Passer au paiement</fr>
+  </entry>
+  <entry key="product_s_not_available">
+    <en>Product %s not available</en>
+    <fr>Produit %s non disponible</fr>
+  </entry>
+  <entry key="product_description">
+    <en>Product description</en>
+    <fr>Description du produit</fr>
+  </entry>
+  <entry key="product_global_stock">
+    <en>Product global stock</en>
+    <fr>Stock global du produit</fr>
+  </entry>
+  <entry key="product_images">
+    <en>Product Images</en>
+    <fr>Images du produit</fr>
+  </entry>
+  <entry key="product_name">
+    <en>Product name</en>
+    <fr>Nom du produit</fr>
+  </entry>
+  <entry key="product_not_found_during_order_save">
+    <en>Product not found during order save</en>
+    <fr>Produit introuvable lors de l enregistrement de la commande</fr>
+  </entry>
+  <entry key="product_not_found">
+    <en>Product not found.</en>
+    <fr>Produit introuvable.</fr>
+  </entry>
+  <entry key="product_unavailable">
+    <en>Product unavailable</en>
+    <fr>Produit indisponible</fr>
+  </entry>
+  <entry key="quantity_must_be_numeric">
+    <en>quantity must be numeric</en>
+    <fr>quantity doit etre numerique</fr>
+  </entry>
+  <entry key="quantitychange_must_be_a_non_zero_numeric_value">
+    <en>quantityChange must be a non-zero numeric value</en>
+    <fr>quantityChange doit etre une valeur numerique non nulle</fr>
+  </entry>
+  <entry key="redirecting_to_your_account">
+    <en>Redirecting to your account...</en>
+    <fr>Redirection vers votre compte...</fr>
+  </entry>
+  <entry key="refreshing_quote">
+    <en>Refreshing quote...</en>
+    <fr>Actualisation du devis...</fr>
+  </entry>
+  <entry key="reorder_products">
+    <en>Reorder products</en>
+    <fr>Recommander des produits</fr>
+  </entry>
+  <entry key="requested_quantity_exceeds_stock_for_product_s">
+    <en>Requested quantity exceeds stock for product %s</en>
+    <fr>La quantite demandee depasse le stock pour le produit %s</fr>
+  </entry>
+  <entry key="requested_quantity_exceeds_stock_for_variant_s">
+    <en>Requested quantity exceeds stock for variant %s</en>
+    <fr>La quantite demandee depasse le stock pour la variante %s</fr>
+  </entry>
+  <entry key="review_items_and_proceed_to_secure_checkout">
+    <en>Review items and proceed to secure checkout.</en>
+    <fr>Verifiez les articles et passez a un paiement securise.</fr>
+  </entry>
+  <entry key="saleprice_must_be_numeric">
+    <en>salePrice must be numeric</en>
+    <fr>salePrice doit etre numerique</fr>
+  </entry>
+  <entry key="same_day_deals">
+    <en>Same-day deals</en>
+    <fr>Offres du jour meme</fr>
+  </entry>
+  <entry key="saved_addresses">
+    <en>Saved addresses</en>
+    <fr>Adresses enregistrees</fr>
+  </entry>
+  <entry key="search_by_name_brand_or_description">
+    <en>Search by name, brand or description</en>
+    <fr>Rechercher par nom, marque ou description</fr>
+  </entry>
+  <entry key="search_products_liquids_kits">
+    <en>Search products, liquids, kits</en>
+    <fr>Rechercher produits, liquides, kits</fr>
+  </entry>
+  <entry key="search_compare_and_add_to_cart_with_marketplace_level_browsing_controls">
+    <en>Search, compare and add to cart with marketplace-level browsing controls.</en>
+    <fr>Recherchez, comparez et ajoutez au panier avec des controles de navigation de niveau marketplace.</fr>
+  </entry>
+  <entry key="secure_delivery_and_payment_flow">
+    <en>Secure delivery and payment flow.</en>
+    <fr>Livraison securisee et parcours de paiement securise.</fr>
+  </entry>
+  <entry key="set_up_your_storefront_admin_access">
+    <en>Set up your storefront admin access.</en>
+    <fr>Configurez votre acces administrateur a la vitrine.</fr>
+  </entry>
+  <entry key="shipping_details">
+    <en>Shipping details</en>
+    <fr>Details de livraison</fr>
+  </entry>
+  <entry key="shop_by_trend">
+    <en>Shop by trend</en>
+    <fr>Acheter par tendance</fr>
+  </entry>
+  <entry key="shop_now">
+    <en>Shop now</en>
+    <fr>Acheter maintenant</fr>
+  </entry>
+  <entry key="sign_in">
+    <en>Sign in</en>
+    <fr>Se connecter</fr>
+  </entry>
+  <entry key="sign_in_required">
+    <en>Sign in required</en>
+    <fr>Connexion requise</fr>
+  </entry>
+  <entry key="signing_in">
+    <en>Signing in...</en>
+    <fr>Connexion en cours...</fr>
+  </entry>
+  <entry key="signup_failed">
+    <en>Signup failed</en>
+    <fr>Echec de l inscription</fr>
+  </entry>
+  <entry key="sku_cannot_be_empty">
+    <en>sku cannot be empty</en>
+    <fr>sku ne peut pas etre vide</fr>
+  </entry>
+  <entry key="sku_title_price_and_quantity_are_required">
+    <en>sku, title, price and quantity are required</en>
+    <fr>sku, titre, prix et quantite sont requis</fr>
+  </entry>
+  <entry key="slug_cannot_be_empty">
+    <en>slug cannot be empty</en>
+    <fr>slug ne peut pas etre vide</fr>
+  </entry>
+  <entry key="slug_is_required">
+    <en>slug is required</en>
+    <fr>slug est requis</fr>
+  </entry>
+  <entry key="smart_search_optimized_checkout_order_memory_account_center">
+    <en>Smart search, optimized checkout, order memory, account center.</en>
+    <fr>Recherche intelligente, paiement optimise, historique des commandes, centre du compte.</fr>
+  </entry>
+  <entry key="state_error">
+    <en>state error</en>
+    <fr>etat d erreur</fr>
+  </entry>
+  <entry key="title_cannot_be_empty">
+    <en>title cannot be empty</en>
+    <fr>title ne peut pas etre vide</fr>
+  </entry>
+  <entry key="trending_now">
+    <en>Trending now</en>
+    <fr>Tendance du moment</fr>
+  </entry>
+  <entry key="type_battery_must_be_numeric">
+    <en>type_battery must be numeric</en>
+    <fr>type_battery doit etre numerique</fr>
+  </entry>
+  <entry key="unable_to_add_image">
+    <en>Unable to add image.</en>
+    <fr>Impossible d ajouter l image.</fr>
+  </entry>
+  <entry key="unable_to_add_variant">
+    <en>Unable to add variant.</en>
+    <fr>Impossible d ajouter la variante.</fr>
+  </entry>
+  <entry key="unable_to_adjust_inventory">
+    <en>Unable to adjust inventory.</en>
+    <fr>Impossible d ajuster l inventaire.</fr>
+  </entry>
+  <entry key="unable_to_calculate_checkout_quote">
+    <en>Unable to calculate checkout quote.</en>
+    <fr>Impossible de calculer le devis de paiement.</fr>
+  </entry>
+  <entry key="unable_to_create_brand">
+    <en>Unable to create brand.</en>
+    <fr>Impossible de creer la marque.</fr>
+  </entry>
+  <entry key="unable_to_create_category">
+    <en>Unable to create category.</en>
+    <fr>Impossible de creer la categorie.</fr>
+  </entry>
+  <entry key="unable_to_create_product">
+    <en>Unable to create product.</en>
+    <fr>Impossible de creer le produit.</fr>
+  </entry>
+  <entry key="unable_to_delete_image">
+    <en>Unable to delete image.</en>
+    <fr>Impossible de supprimer l image.</fr>
+  </entry>
+  <entry key="unable_to_delete_variant">
+    <en>Unable to delete variant.</en>
+    <fr>Impossible de supprimer la variante.</fr>
+  </entry>
+  <entry key="unable_to_load_admin_catalog_list">
+    <en>Unable to load admin catalog list.</en>
+    <fr>Impossible de charger la liste du catalogue admin.</fr>
+  </entry>
+  <entry key="unable_to_load_catalog">
+    <en>Unable to load catalog.</en>
+    <fr>Impossible de charger le catalogue.</fr>
+  </entry>
+  <entry key="unable_to_load_product_data">
+    <en>Unable to load product data.</en>
+    <fr>Impossible de charger les donnees du produit.</fr>
+  </entry>
+  <entry key="unable_to_place_order">
+    <en>Unable to place order.</en>
+    <fr>Impossible de passer la commande.</fr>
+  </entry>
+  <entry key="unable_to_update_product">
+    <en>Unable to update product.</en>
+    <fr>Impossible de mettre a jour le produit.</fr>
+  </entry>
+  <entry key="unable_to_update_variant">
+    <en>Unable to update variant.</en>
+    <fr>Impossible de mettre a jour la variante.</fr>
+  </entry>
+  <entry key="update_product">
+    <en>Update product</en>
+    <fr>Mettre a jour le produit</fr>
+  </entry>
+  <entry key="url_is_required">
+    <en>url is required</en>
+    <fr>url est requis</fr>
+  </entry>
+  <entry key="user_or_product_not_found">
+    <en>User or product not found</en>
+    <fr>Utilisateur ou produit introuvable</fr>
+  </entry>
+  <entry key="userid_and_productid_are_required">
+    <en>userId and productId are required</en>
+    <fr>userId et productId sont requis</fr>
+  </entry>
+  <entry key="userid_is_required">
+    <en>userId is required</en>
+    <fr>userId est requis</fr>
+  </entry>
+  <entry key="variant_s_not_available_for_product_s">
+    <en>Variant %s not available for product %s</en>
+    <fr>La variante %s n est pas disponible pour le produit %s</fr>
+  </entry>
+  <entry key="variant_not_found">
+    <en>Variant not found</en>
+    <fr>Variante introuvable</fr>
+  </entry>
+  <entry key="variant_not_found_for_this_product">
+    <en>Variant not found for this product</en>
+    <fr>Variante introuvable pour ce produit</fr>
+  </entry>
+  <entry key="variant_price">
+    <en>Variant price</en>
+    <fr>Prix de la variante</fr>
+  </entry>
+  <entry key="variant_quantity">
+    <en>Variant quantity</en>
+    <fr>Quantite de la variante</fr>
+  </entry>
+  <entry key="variant_sku">
+    <en>Variant SKU</en>
+    <fr>SKU de la variante</fr>
+  </entry>
+  <entry key="variant_sku_already_exists">
+    <en>Variant SKU already exists</en>
+    <fr>Le SKU de la variante existe deja</fr>
+  </entry>
+  <entry key="variant_title">
+    <en>Variant title</en>
+    <fr>Titre de la variante</fr>
+  </entry>
+  <entry key="variantid_must_be_numeric">
+    <en>variantId must be numeric</en>
+    <fr>variantId doit etre numerique</fr>
+  </entry>
+  <entry key="view_all_products">
+    <en>View all products</en>
+    <fr>Voir tous les produits</fr>
+  </entry>
+  <entry key="view_product">
+    <en>View product</en>
+    <fr>Voir le produit</fr>
+  </entry>
+  <entry key="volume_must_be_numeric">
+    <en>volume must be numeric</en>
+    <fr>volume doit etre numerique</fr>
+  </entry>
+  <entry key="welcome_back">
+    <en>Welcome back</en>
+    <fr>Bon retour</fr>
+  </entry>
+  <entry key="wishlist_item_not_found">
+    <en>Wishlist item not found</en>
+    <fr>Article de la liste de souhaits introuvable</fr>
+  </entry>
+  <entry key="your_account">
+    <en>Your account</en>
+    <fr>Votre compte</fr>
+  </entry>
+  <entry key="your_cart">
+    <en>Your Cart</en>
+    <fr>Votre panier</fr>
+  </entry>
+  <entry key="your_cart_is_empty">
+    <en>Your cart is empty</en>
+    <fr>Votre panier est vide</fr>
+  </entry>
+  <entry key="marketplace">
+    <en>Marketplace</en>
+    <fr>Boutique en ligne</fr>
+  </entry>
+  <entry key="e_liquid">
+    <en>E-Liquid</en>
+    <fr>E-liquide</fr>
+  </entry>
+  <entry key="boxes">
+    <en>Boxes</en>
+    <fr>Box</fr>
+  </entry>
+  <entry key="latest_drops">
+    <en>Latest Drops</en>
+    <fr>Dernieres nouveautes</fr>
+  </entry>
+  <entry key="see_more">
+    <en>See more</en>
+    <fr>Voir plus</fr>
+  </entry>
+  <entry key="popular_products">
+    <en>Popular products</en>
+    <fr>Produits populaires</fr>
+  </entry>
+  <entry key="product_list">
+    <en>Product List</en>
+    <fr>Liste des produits</fr>
+  </entry>
+  <entry key="ratings">
+    <en>ratings</en>
+    <fr>avis</fr>
+  </entry>
+  <entry key="in_stock">
+    <en>in stock</en>
+    <fr>en stock</fr>
+  </entry>
+  <entry key="available">
+    <en>available</en>
+    <fr>disponibles</fr>
+  </entry>
+  <entry key="add_quantity_to_cart">
+    <en>Add {{ quantity() }} to cart</en>
+    <fr>Ajouter {{ quantity() }} au panier</fr>
+  </entry>
+  <entry key="wishlisted">
+    <en>Wishlisted</en>
+    <fr>Ajoute a la liste de souhaits</fr>
+  </entry>
+  <entry key="customers_also_viewed">
+    <en>Customers also viewed</en>
+    <fr>Les clients ont aussi consulte</fr>
+  </entry>
+  <entry key="admin">
+    <en>Admin</en>
+    <fr>Administrateur</fr>
+  </entry>
+  <entry key="user">
+    <en>User</en>
+    <fr>Utilisateur</fr>
+  </entry>
+</translations>
